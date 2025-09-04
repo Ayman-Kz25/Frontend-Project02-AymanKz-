@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Perform Store - Products</title>
+    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet"
+  </head>
+  <body data-page="products">
+    <!-- Header -->
+    <header class="site-header">
+      <nav class="nav container">
+        <a href="index.html" class="logo">Perform<span>Store</span></a>
+        <div class="main-nav">
+          <a href="index.html">Home</a>
+          <a href="products.html">Products</a>
+          <a href="about.html">About</a>
+          <a href="contact.html">Contact</a>
+          <a href="cart.html" class="cart-link">Cart (<span
+              id="cart-count">0</span>)</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Page Heading -->
+    <section class="section container">
+      <h1>Our Products</h1>
+      <div class="filters">
+        <input
+          type="text"
+          id="search"
+          class="input"
+          placeholder="Search products..." />
+        <select id="category" aria-label="Category">
+          <option value>All Categories</option>
+        </select>
+        <select id="sort" aria-label="Filter">
+          <option value>Sort By</option>
+          <option value="price-asc">Price (Low → High)</option>
+          <option value="price-desc">Price (High → Low)</option>
+          <option value="name">Name (A → Z)</option>
+          <option value="rating">Rating</option>
+        </select>
+      </div>
+      <div id="products-grid" class="grid"></div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="site-footer container">
+      <div class="grid">
+        <div>
+          <h3>Perform Store</h3>
+          <p>Shop smart, shop Perform.</p>
+        </div>
+        <div><p>&copy; 2025 PerformStore. All Rights Reserved</p></div>
+        <div>
+          <p><a href="contact.html">Contact us</a></p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="app.js"></script>
+  </body>
+</html>

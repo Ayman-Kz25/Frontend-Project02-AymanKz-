@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Perform Store - Home</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body data-page="home">
+
+  <!-- Header -->
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="index.html" class="logo">Perform<span>Store</span></a>
+      <div class="main-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="cart.html" class="cart-link">Cart (<span id="cart-count">0</span>)</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero container">
+    <div class="hero-card">
+      <div>
+        <h1>Shop Smarter, Live Better</h1>
+        <p class="lead">Discover top-quality products with seamless shopping.</p>
+        <div class="cta">
+          <a class="btn" href="products.html">Shop Now</a>
+          <a class="btn secondary" href="about.html">Learn More</a>
+        </div>
+      </div>
+      <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30?q=80&w=600" alt="Shopping illustration">
+    </div>
+  </section>
+
+  <!-- Featured Products -->
+  <section class="section container">
+    <h2>Featured Products</h2>
+    <div id="featured-list" class="grid"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="site-footer container">
+    <div class="grid">
+      <div><h3>Perform Store</h3><p>Shop smart, shop Perform.</p></div>
+      <div><p>&copy; 2025 PerformStore. All Rights Reserved</p></div>
+      <div><p><a href="contact.html">Contact us</a></p></div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
